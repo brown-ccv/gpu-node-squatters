@@ -8,7 +8,7 @@ use gpu_node_squatters::{run, RunConfig, SquatMode};
 #[command(name = "gpu-node-squatters")]
 #[command(about = "Detect users squatting on GPUs in Slurm accounting exports")]
 struct Cli {
-    #[arg(long, default_value = "pstey_all_jobs.csv")]
+    #[arg(long, default_value = "input/oscar_all_jobs.csv")]
     input: PathBuf,
 
     #[arg(long, default_value = "output/gpu_squat_jobs.csv")]

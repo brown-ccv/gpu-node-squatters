@@ -77,7 +77,7 @@ cargo run --release -- [OPTIONS]
 
 | Option                    | Default                      | Description                                              |
 |---------------------------|------------------------------|----------------------------------------------------------|
-| `--input`                 | `pstey_all_jobs.csv`         | Path to the input Slurm accounting CSV                   |
+| `--input`                 | `input/oscar_all_jobs.csv`         | Path to the input Slurm accounting CSV                   |
 | `--output-jobs`           | `output/gpu_squat_jobs.csv`  | Path for per-job flagged output CSV                      |
 | `--output-users`          | `output/gpu_squat_users.csv` | Path for per-user aggregate output CSV                   |
 | `--output-decode-failed`  | *(none)*                     | Optional path for CSV of jobs that failed decoding       |
